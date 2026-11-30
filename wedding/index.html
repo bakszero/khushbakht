@@ -27,7 +27,7 @@ body { display: grid; place-items: center; background: #EFE8DC; color: #5A4326; 
 <p id="msg" hidden>This invitation link isn’t quite right.<br>Please ask the family for a fresh one.</p>
 <script>
 (async function () {
-  var W = { s: "DVK+lRSWSFJ17nTvCyWLvQ==", i: "1w6Q8Dme1jH5u+k2", c: "6E0WIkiQDa60xH56QMOFo2hmN7o6JBYdI3TCY4GhUpT6sm7j400=", n: 200000 };
+  var W = { s: "VPBL+QmWRqajEAXJerYIMA==", i: "At7bPHYkLX1GttA2", c: "msznv39k6KQbURyTIIsAYaWxfb9ShGcFBOjafVw9SQyChlj5Sak=", n: 200000 };
   function bytes(s) { var b = atob(s), a = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; }
   try {
     // the word is this page's own address; it opens the invitation's real key, which is never published in the clear
@@ -38,7 +38,7 @@ body { display: grid; place-items: center; background: #EFE8DC; color: #5A4326; 
     var guest = location.hash.length > 1 ? "/" + location.hash.slice(1) : "";
     // "b" names the build of the invitation: each new build is a new address, so a browser never shows a saved older copy.
     // The invitation puts the short address back in the bar.
-    location.replace("../?w=" + encodeURIComponent(word) + "&b=71f8049d" + "#" + key + guest);
+    location.replace("../?w=" + encodeURIComponent(word) + "&b=9d02d68f" + "#" + key + guest);
   } catch (e) { document.getElementById("msg").hidden = false; }
 })();
 </script>
